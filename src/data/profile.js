@@ -49,19 +49,19 @@ export const education = [
 ];
 export const experience = [
    { title: "Visiting Student at IDG, SUSTech, China", organization: "Immersive Design Group (IDG), School of Design, Southern University of Science and Technology, China", period: "Jan 2026 – Sep 2026", details: ["Conducting research on XR technologies, Human-Robot Interaction and Technology for Accessibility."] },
-  { title: "Researcher", organization: "SELAB, University of Science, VNU-HCM", period: "2022 – Present", details: ["Conducting research on Human–Computer Interaction, XR technologies, and AI-enabled interaction."] },
+  { title: "Researcher Engineer", organization: "SELAB, University of Science, VNU-HCM", period: "2022 – Present", details: ["Conducting research on Human–Computer Interaction, XR technologies, and AI-enabled interaction."] },
   { title: "Teaching Assistant", organization: "University of Science, VNU-HCM", period: "2022 – Present", details: ["Courses include Introduction to HCI, Object-Oriented Programming, Web Development, Game / 3D Application Development, and Mobile Development."] },
 ];
 export const skills = [
-  { title: "Development", items: ["AR / VR / MR", "Web development", "Mobile development", "ML model deployment", "Robot Simulation using ROS2 & Unity"] },
-  { title: "Languages & frameworks", items: ["Unity", "React", "C#", "Python", "SQL", "Nav2 (ROS2)"] },
+  { title: "Development", items: ["XR/Mobile/Web development", "Machine Learning", "AI-enabled Interaction", "Robot Simulation using Unity-ROS2"] },
+  { title: "Languages & frameworks", items: ["Unity", "React", "C#", "C/C++", "Python", "Linux", "Arduino", "Nav2 (ROS2)"] },
   { title: "Research & design", items: ["System design", "UX design", "User study design", "Statistical analysis"] },
 ];
 // Each activity accepts title, organization, period, details[], and optional href.
 // Add verified reviewing, volunteering, organizing, or talk records here.
 export const academicActivities = [
-  { title: "Technical Supporter of The ACM Multimedia EVENTA Grand Challenge 2025", period: "2025", details: ["Role: Web Chair"] },
-  { title: "Technical Supporter of The ACM Multimedia AOCV Workshop 2025",  period: "2025", details: ["Role: Web Chair"] },
-  { title: "Technical Supporter of The ACCV LAVA Workshop 2024",  period: "2024", details: ["Role: Web Chair"] },
+  { title: "Technical Support of The ACM Multimedia EVENTA Grand Challenge 2025", period: "2025", details: ["Role: Web Chair"] },
+  { title: "Technical Support of The ACM Multimedia AOCV Workshop 2025",  period: "2025", details: ["Role: Web Chair"] },
+  { title: "Technical Support of The ACCV LAVA Workshop 2024",  period: "2024", details: ["Role: Web Chair"] },
 ];
 export const otherActivities = [];
