@@ -53,8 +53,8 @@ export const experience = [
   { title: "Teaching Assistant", organization: "University of Science, VNU-HCM", period: "2022 – Present", details: ["Courses include Introduction to HCI, Object-Oriented Programming, Web Development, Game / 3D Application Development, and Mobile Development."] },
 ];
 export const skills = [
-  { title: "Development", items: ["XR/Mobile/Web development", "Machine Learning", "AI-enabled Interaction", "Robot Simulation using Unity-ROS2"] },
-  { title: "Languages & frameworks", items: ["Unity", "React", "C#", "C/C++", "Python", "Linux", "Arduino", "Nav2 (ROS2)"] },
+  { title: "Development", items: ["XR/Mobile/Web development", "Machine Learning", "AI-enabled Interaction", "AI Agent Development", "Robot Simulation using Unity-ROS2"] },
+  { title: "Languages & frameworks", items: ["Unity", "React", "C#", "C/C++", "Python", "Linux", "Google-ADK", "Arduino", "Nav2 (ROS2)"] },
   { title: "Research & design", items: ["System design", "UX design", "User study design", "Statistical analysis"] },
 ];
 // Each activity accepts title, organization, period, details[], and optional href.
