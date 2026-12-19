@@ -1,18 +1,33 @@
 export const publications = [
-    //  {
-    //     "Authors": [
-    //         "Duy-Nam Ly", "Wolfgang Stuerzlinger", "Minh-Triet Tran", "Seungwoo Je", "Khanh-Duy Le"
-    //     ],
-    //     "Title": "Multimodal Technique for Multiple Object Selection in VR (Not a real title name for anonymous review)",
-    //     "Publication": "",
-    //     "Volume": "",
-    //     "Number": "",
-    //     "Pages": "",
-    //     "Year": "2026",
-    //     "Publisher": "",
-    //     "Link": "lassay-CHI2027-under-review",
-    //     "Venue": "CHI 2027 (under review)",
-    //     "BibTex": ``},
+     {
+        "Authors": [
+            "Duy-Nam Ly", "Wolfgang Stuerzlinger", "Minh-Triet Tran", "Seungwoo Je", "Khanh-Duy Le"
+        ],
+        "Title": "Lassay: Voice-Enabled Multimodal Interaction for Multiple Object Selection",
+        "Publication": "",
+        "Volume": "",
+        "Number": "",
+        "Pages": "",
+        "Year": "2027",
+        "Publisher": "",
+        "Venue": "CHI 2027 (accepted)",
+        "BibTex": ``
+    },
+    {
+        "Authors": [
+            "Anna Surovkova", "Xuehan Huang", "Duy-Nam Ly", "Tianze Xie", "Xuesong Zhang", "Seungwoo Je"
+        ],
+        "Title": "Beyond Transcription: Supporting Deaf and Hard of Hearing People in Voice Calls Communication",
+        "Publication": "",
+        "Volume": "",
+        "Number": "",
+        "Pages": "",
+        "Year": "2027",
+        "Publisher": "",
+        
+        "Venue": "CHI 2027 (accepted)",
+        "BibTex": ``
+    },
     {
         "Authors": [
             "Khanh-Duy Le", "Duy-Nam Ly", "Thanh-Thai La", "Cuong Nguyen", "Morten Fjeld", "Tam V Nguyen", "Minh-Triet Tran"

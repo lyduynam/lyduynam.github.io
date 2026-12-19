@@ -1067,7 +1067,7 @@ a.tag:hover { color: var(--accent); background: var(--surface); border-color: va
 .recent-publications .publication-content { padding: 0; }
 .recent-publications .compact.publication-item h3 { font-size: 14px; }
 .recent-publications .publication-actions { margin-top: 5px; }
-.publication-year { font-size: 11px; color: var(--muted); }
+.publication-year { font-size: 11px; color: var(--muted); font-weight: 500; line-height: 1.4; }
 .publication-actions svg { display: none; }
 .compact .update-copy { display: block; }
 .compact .update-item { grid-template-columns: 90px minmax(0,1fr); }
