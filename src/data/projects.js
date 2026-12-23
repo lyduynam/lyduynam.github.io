@@ -19,11 +19,11 @@ const researchProjects = [
     summary: "Collaborative virtual reality for practicing tour guiding together.",
 overview: "This project explores how augmented reality (AR) visualization concepts can enhance robot transparency and improve human-robot interaction. As part of this work, I developed a mixed reality prototype to investigate how robots' internal representations affect users's mental models.",  },
   {
-    slug: "lassay", title: "Novel Technique for Multiple Object Selection in Virtual Reality", year: "2026",
+    slug: "lassay", title: "Multimodal Interaction for Multiple Object Selection", year: "2026",
     // Temporary title for anonymous review; replace with the actual title after the review period.
    // publicationLink: "Under Review",
-    tags: ["XR Interface", "Multimodal Interaction"], cover: "/images/projects/lassay.png",
-    note: "Under review",
+    tags: ["XR", "Multimodal Interaction", "Input Technique"], cover: "/images/projects/lassay.png",
+    note: "CHI 2027 (accepted)",
     //youtubeUrl: "https://www.youtube.com/watch?v=HyKfxd-4Ih8",
     
     coverCaption: "Concept illustration of our proposed technique for multiple object selection in virtual reality (VR) environments.",
@@ -86,7 +86,7 @@ overview: "This project explores how augmented reality (AR) visualization concep
    {
     slug: "artvista", title: "ARtVista: Gateway To Empower Anyone Into Artist", year: "2024",
     publicationLinks: ["https://doi.org/10.1145/3613905.3650760"],
-    tags: ["XR", "Generative AI"], cover: "/images/projects/artvista.png",
+    tags: ["Generative AI"], cover: "/images/projects/artvista.png",
     coverCaption: "Drawing is an art that enables people to express their imagination and emotions. However, individuals usually face challenges in drawing, especially when translating conceptual ideas into visually coherent representations and bridging the gap between mental visualization and practical execution. In response, we propose ARtVista - a novel system integrating AR and generative AI technologies. ARtVista not only recommends reference images aligned with users’ abstract ideas and generates sketches for users to draw but also goes beyond, crafting vibrant paintings in various painting styles. ARtVista also offers users an alternative approach to create striking paintings by simulating the paint-by-number concept on reference images, empowering users to create visually stunning artwork devoid of the necessity for advanced drawing skills. We perform a pilot study and reveal positive feedback on its usability, emphasizing its effectiveness in visualizing user ideas and aiding the painting process to achieve stunning pictures without requiring advanced drawing skills.",
     note: "CHI Extended Abstract 2024",
     abstract: "Mixed Reality (MR) is often viewed and experienced by users wearing specialized head-mounted displays (HMDs) to perceive virtual objects spatially positioned in the users’ physical environment. In a classroom or during on-stage presentation, it is often presenters only who are equipped with MR HMDs. However, since spectators most often outnumber presenters, equipping collocated spectators with HMDs to create a shared immersive experience can be costly. This imbalance can result in inefficient presenter-spectator communication and can reduce spectator engagement. To address the need of viewing MR content in such collocated asymmetric groups, we present a concept called XRPublicSpectator. This system utilizes a large display to present a third-person-view of the MR environment constructed by combining RGB-D data of the physical space obtained from a depth-sensing camera with objects from the same virtual environment as tracked by the MR HMDs. Leveraging the XRPublicSpectator concept, we developed an exemplary application which captivated an MR game arena where non-HMD users can watch players performing a duel card game. Results from a preliminary study with the exemplary application show that compared to the first-person MR view, XRPublicSpectator enabled non-HMD users to more comprehensively perceive information within the MR environment and potentially improved their engagement with HMD users and MR contents.",

@@ -8,7 +8,11 @@ export const authorScholar = {
   "Minh-Triet Tran": "https://scholar.google.com/citations?user=lt2ATkkAAAAJ&hl=en",
   "Seungwoo Je": "https://scholar.google.com/citations?user=yecBkvAAAAAJ&hl=en",
   "Morten Fjeld": "https://scholar.google.com/citations?user=ZQhqxscAAAAJ&hl=en",
-  "Cuong Nguyen": "https://scholar.google.com/citations?user=yBl_j4gAAAAJ&hl=en"
+  "Cuong Nguyen": "https://scholar.google.com/citations?user=yBl_j4gAAAAJ&hl=en",
+  "Anna Surovkova": "https://scholar.google.com.vn/citations?user=cHsy_EwAAAAJ&hl=en",
+  "Tianze Xie": "https://scholar.google.com.vn/citations?user=bnkqfCMAAAAJ&hl=en",
+  "Xuesong Zhang": "https://scholar.google.com.vn/citations?user=sUno55YAAAAJ&hl=en",
+  "Xuehan Huang": "https://scholar.google.com.vn/citations?user=r40YVWsAAAAJ&hl=en"
 
 };
 

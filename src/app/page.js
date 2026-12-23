@@ -14,7 +14,7 @@ export default function Home() {
       <div className="intro-copy">
         {/* <p className="eyebrow">HCI · Extended Reality · Intelligent Interfaces</p> */}
         <h1 id="intro-title">Hi, I’m <span>Nam.</span></h1>
-        <p className="intro-bio">{profile.bio}</p>
+        <p className="intro-bio">{profile.bio} <span style={{ fontWeight: "bold" }}>I'm actively seeking a PhD position in XR, Human-AI and Human-Robot Interaction.</span></p>
         <div className="intro-links"><Link className="text-link" href="/about">More about me</Link><span className="link-divider" aria-hidden="true" />{profile.links.map(link => <a key={link.label} className="text-link muted-link" href={link.href} target="_blank" rel="noreferrer">{link.label} <Icon name="arrow-up-right" size={14} /></a>)}{profile.cv && <a className="text-link muted-link" href={profile.cv} target="_blank" rel="noreferrer">CV <Icon name="file" size={14} /></a>}</div>
       </div>
       <div className="intro-profile"><SafeImage src={profile.avatar} fallback="/images/profile-monogram.svg" alt={profile.avatar.endsWith("profile-monogram.svg") ? "Nam’s initials" : "Duy-Nam Ly"} className="profile-avatar" width={200} height={200} eager /><p className="avatar-role">{profile.role}</p></div>
